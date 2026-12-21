@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Student Portal home">
+        <span class="brand-mark">S</span>
+        <span>STUDENT PORTAL</span>
+      </a>
+      <span class="topbar-note">Academic information system</span>
+    </header>
+
+    <section class="login-layout" id="loginView">
+      <div class="intro">
+        <p class="eyebrow">YOUR ACADEMIC SPACE</p>
+        <h1>Everything about your<br><span>student journey.</span></h1>
+        <p class="intro-copy">Sign in to view your profile and academic information in one place.</p>
+        <div class="accent-line"></div>
+      </div>
+
+      <form class="login-card" id="loginForm">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h2>Sign in</h2>
+        <p class="muted">Enter your student credentials to continue.</p>
+
+        <label for="studentId">Student ID</label>
+        <input id="studentId" name="studentId" type="text" inputmode="numeric"
+               placeholder="Enter your student ID" autocomplete="username" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password"
+               placeholder="Enter your password" autocomplete="current-password" required>
+
+        <p class="error-message" id="errorMessage" role="alert"></p>
+        <button type="submit">Sign in <span aria-hidden="true">→</span></button>
+        <p class="login-foot">Need help? Contact your academic office.</p>
+      </form>
+    </section>
+
+    <section class="dashboard hidden" id="dashboardView">
+      <div class="dashboard-heading">
+        <div>
+          <p class="eyebrow">STUDENT DASHBOARD</p>
+          <h1>Welcome back, <span>Student.</span></h1>
+          <p class="muted">Here is your current student information.</p>
+        </div>
+        <button class="logout-button" id="logoutButton" type="button">Log out</button>
+      </div>
+
+      <div class="profile-banner">
+        <div class="avatar">S</div>
+        <div>
+          <p class="profile-label">STUDENT PROFILE</p>
+          <h2>Student Name</h2>
+          <p class="profile-id">Student ID: 24226</p>
+        </div>
+        <span class="status">Active student</span>
+      </div>
+
+      <div class="section-heading">
+        <h2>Personal information</h2>
+        <span>PROFILE DETAILS</span>
+      </div>
+      <div class="info-grid">
+        <article class="info-card"><span>Full name</span><strong>Student Name</strong></article>
+        <article class="info-card"><span>Student ID</span><strong>24226</strong></article>
+        <article class="info-card"><span>Department</span><strong>Computer Science</strong></article>
+        <article class="info-card"><span>Program</span><strong>Undergraduate</strong></article>
+        <article class="info-card"><span>Current status</span><strong>Active</strong></article>
+        <article class="info-card"><span>Institutional email</span><strong>student@example.edu</strong></article>
+      </div>
+
+      <div class="section-heading academic-heading">
+        <h2>Academic overview</h2>
+        <span>ACADEMIC RECORD</span>
+      </div>
+      <div class="info-grid academic-grid">
+        <article class="info-card"><span>Current semester</span><strong>Update required</strong></article>
+        <article class="info-card"><span>Academic year</span><strong>Update required</strong></article>
+        <article class="info-card"><span>Advisor</span><strong>Not provided</strong></article>
+      </div>
+      <p class="demo-note">Demo portal: replace the sample profile details with the student's actual information.</p>
+    </section>
+
+    <footer class="footer">
+      <span>STUDENT PORTAL</span>
+      <span>Designed for a clear and simple experience</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
